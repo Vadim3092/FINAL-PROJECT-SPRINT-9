@@ -1,2 +1,2 @@
-# java-kanban
-Repository for homework project.
+My first project!!!
+
